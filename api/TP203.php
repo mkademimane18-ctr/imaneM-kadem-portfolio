@@ -598,7 +598,7 @@
 
 <div class="tp-info">
 
-                        <h3>Atelier 4</h3>
+                        <h3>Atelier 5</h3>
 
                         <p>
                             MongoDB
@@ -606,18 +606,18 @@
 
                     </div>
 
-                    <a href="../public/docs/Atelier4MONGO.pdf"
+                    <a href="../public/docs/Atelier5MONGO.pdf"
                        class="tp-link"
                        target="_blank"
                        rel="noopener noreferrer">
-                       voir atelier 4 (captures d'écran)
+                       voir atelier 5 (captures d'écran)
                     </a>
 
-                    <a href="../public/docs/Atelier4MONGO2.pdf"
+                    <a href="../public/docs/Atelier5MONGO2.pdf"
                        class="tp-link"
                        target="_blank"
                        rel="noopener noreferrer">
-                       voir atelier 4 (Questions de synthèse)
+                       voir atelier 5 (Questions de synthèse)
                     </a>
                 </div>
             </div>
