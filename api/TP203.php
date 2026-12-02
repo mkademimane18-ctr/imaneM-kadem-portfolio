@@ -594,6 +594,33 @@
                 </div>
 
 
+           <div class="tp-card">
+
+<div class="tp-info">
+
+                        <h3>Atelier 4</h3>
+
+                        <p>
+                            MongoDB
+                        </p>
+
+                    </div>
+
+                    <a href="../public/docs/Atelier4MONGO.pdf"
+                       class="tp-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                       voir atelier 4 (captures d'écran)
+                    </a>
+
+                    <a href="../public/docs/Atelier4MONGO2.pdf"
+                       class="tp-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                       voir atelier 4 (Questions de synthèse)
+                    </a>
+                </div>
+            </div>
         </div>
 
     </div>
