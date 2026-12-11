@@ -621,6 +621,49 @@
                     </a>
                 </div>
             </div>
+
+
+           <div class="tp-card">
+
+<div class="tp-info">
+
+                        <h3>Atelier 6</h3>
+
+                        <p>
+                            MongoDB
+                        </p>
+
+                    </div>
+
+                    <a href="../public/docs/gui_atlas.py"
+                       class="tp-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                       voir atelier 6 ( gui_atlas.py code Python)
+                    </a>
+                     <a href="../public/docs/dashboard.py"
+                       class="tp-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                       voir atelier 6 ( dashboard.py code Python)
+                    </a>
+                    <a href="../public/docs/config.py"
+                       class="tp-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                       voir atelier 6 ( config.py code Python)
+                    </a>
+
+                    <a href="../public/docs/Atelier6MONGO2.pdf"
+                       class="tp-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                       voir atelier 6 (captures d'écran)
+                    </a>
+                </div>
+            </div>
+
+
         </div>
 
     </div>
