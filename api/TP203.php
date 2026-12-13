@@ -570,7 +570,7 @@
                        voir atelier 3 (Questions de synthèse)
                     </a>
                 </div>
-            </div>
+        
 
               <div class="tp-card">
 
@@ -592,6 +592,7 @@
                     </a>
 
                 </div>
+        
 
 
            <div class="tp-card">
@@ -620,8 +621,7 @@
                        voir atelier 5 (Questions de synthèse)
                     </a>
                 </div>
-            </div>
-
+      
 
            <div class="tp-card">
 
@@ -647,13 +647,14 @@
                        rel="noopener noreferrer">
                        voir atelier 6 ( dashboard.py code Python)
                     </a>
+                    <br>
                     <a href="../public/docs/config.py"
                        class="tp-link"
                        target="_blank"
                        rel="noopener noreferrer">
                        voir atelier 6 ( config.py code Python)
                     </a>
-
+<br>
                     <a href="../public/docs/Atelier6MONGO2.pdf"
                        class="tp-link"
                        target="_blank"
@@ -661,7 +662,7 @@
                        voir atelier 6 (captures d'écran)
                     </a>
                 </div>
-            </div>
+          
 
 
         </div>
