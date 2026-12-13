@@ -144,21 +144,44 @@
         /* ================= TP CARDS ================= */
 
         .tp-list {
-            display: grid;
-            gap: 20px;
-        }
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
 
-        .tp-card {
-            background: white;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 20px;
-            transition: 0.3s;
-        }
+       .tp-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: space-between;
+
+    gap: 15px;
+    min-height: 180px;
+    transition: 0.3s;
+}
+
+.tp-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.tp-link {
+    display: block;
+    width: 100%;
+    background: #4f46e5;
+    color: white;
+    text-decoration: none;
+    padding: 11px 15px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+}
 
         .tp-card:hover {
             transform: translateY(-3px);
@@ -177,17 +200,6 @@
             color: #64748b;
         }
 
-        .tp-link {
-            background: #4f46e5;
-            color: white;
-            text-decoration: none;
-            padding: 11px 20px;
-            border-radius: 8px;
-            font-weight: 600;
-            white-space: nowrap;
-            text-align: center;
-        }
-
         .tp-link:hover {
             background: #3730a3;
         }
@@ -202,6 +214,19 @@
 
         /* ================= RESPONSIVE ================= */
 
+
+        @media (max-width: 650px) {
+    .categories,
+    .tp-list {
+        grid-template-columns: 1fr;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
         @media (max-width: 650px) {
 
             .categories {
