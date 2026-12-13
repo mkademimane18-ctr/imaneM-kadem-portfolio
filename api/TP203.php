@@ -689,6 +689,30 @@
                 </div>
           
 
+              
+
+                <div class="tp-card">
+
+                    <div class="tp-info">
+
+                        <h3>EFF NOSQL</h3>
+
+                        <p>
+                            MongoDB
+                        </p>
+
+                    </div>
+
+                    <a href="../public/docs/EFFNOSQL.pdf"
+                       class="tp-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                       voir EFF
+                    </a>
+
+                </div>
+
+
 
         </div>
 
