@@ -251,7 +251,7 @@
             <div class="tp-card">
 
                 <div class="tp-info">
-                    <h3>TP 1 - Introduction à React</h3>
+                    <h3>Atelier 1 - Introduction à JavaScript</h3>
 
                     <p>
                         Découverte de React, création d'un projet
@@ -261,11 +261,17 @@
                     <span class="tag">React JS</span>
                 </div>
 
-                <a href="../public/docs/React1.pdf"
+                <a href="../public/docs/Atelier1REACT.pdf"
                    class="tp-link"
                    target="_blank"
                    rel="noopener noreferrer">
-                    Voir le TP
+                    Voir le Rapport
+                </a>
+                <a href="../public/docs/atelier1.js"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir les codes se forme fichier js
                 </a>
 
             </div>
