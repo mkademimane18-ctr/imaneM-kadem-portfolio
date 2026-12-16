@@ -279,7 +279,7 @@
                 CSS et JavaScript.
             </p>
 
-            <a href="#" class="btn">
+            <a href="TP204.php" class="btn">
                 Voir les TPs
             </a>
 

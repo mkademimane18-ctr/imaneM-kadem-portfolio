@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Développement Front-End React - Imane Mkadem</title>
+
+    <style>
+
+        /* GENERAL */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #eef2ff;
+            color: #1e293b;
+            min-height: 100vh;
+        }
+
+        /* HEADER */
+
+        header {
+            background: white;
+            padding: 25px 8%;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        header h1 {
+            color: #4f46e5;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: #64748b;
+        }
+
+        /* CONTAINER */
+
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: 45px auto;
+        }
+
+        .back {
+            display: inline-block;
+            margin-bottom: 25px;
+            text-decoration: none;
+            color: #4f46e5;
+            font-weight: 600;
+        }
+
+        /* TITLE */
+
+        .title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .title .icon {
+            font-size: 65px;
+            margin-bottom: 10px;
+        }
+
+        .title h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .title p {
+            color: #64748b;
+            line-height: 1.7;
+        }
+
+        /* MODULE INFO */
+
+        .module-info {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 35px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+        }
+
+        .module-info h3 {
+            color: #4f46e5;
+            margin-bottom: 12px;
+        }
+
+        .module-info p {
+            color: #64748b;
+            line-height: 1.8;
+        }
+
+        /* TP LIST */
+
+        .tp-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        .tp-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            transition: 0.3s;
+        }
+
+        .tp-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        }
+
+        .tp-info {
+            flex: 1;
+        }
+
+        .tp-info h3 {
+            margin-bottom: 8px;
+            color: #1e293b;
+        }
+
+        .tp-info p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e0e7ff;
+            color: #4338ca;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        .tp-link {
+            background: #4f46e5;
+            color: white;
+            text-decoration: none;
+            padding: 11px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            white-space: nowrap;
+            text-align: center;
+        }
+
+        .tp-link:hover {
+            background: #3730a3;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #64748b;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 650px) {
+
+            .container {
+                width: 90%;
+            }
+
+            .tp-card {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .tp-link {
+                width: 100%;
+            }
+
+            .title h2 {
+                font-size: 24px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>Imane Mkadem</h1>
+        <p>Mes Travaux Pratiques</p>
+    </header>
+
+    <div class="container">
+
+        <a href="index.php" class="back">
+            ← Retour au portfolio
+        </a>
+
+        <!-- TITLE -->
+
+        <div class="title">
+
+            <div class="icon">⚛️</div>
+
+            <h2>Développement Front-End React</h2>
+
+            <p>
+                Découvrez mes travaux pratiques et mes réalisations
+                dans le développement Front-End avec React.
+            </p>
+
+        </div>
+
+        <!-- MODULE INFORMATION -->
+
+        <div class="module-info">
+
+            <h3>À propos du module</h3>
+
+            <p>
+                Ce module permet de découvrir et de maîtriser
+                les concepts fondamentaux de React pour créer
+                des interfaces web modernes, interactives
+                et dynamiques.
+            </p>
+
+        </div>
+
+        <!-- TP LIST -->
+
+        <div class="tp-list">
+
+            <!-- TP 1 -->
+
+            <div class="tp-card">
+
+                <div class="tp-info">
+                    <h3>TP 1 - Introduction à React</h3>
+
+                    <p>
+                        Découverte de React, création d'un projet
+                        et compréhension de son fonctionnement.
+                    </p>
+
+                    <span class="tag">React JS</span>
+                </div>
+
+                <a href="../public/docs/React1.pdf"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir le TP
+                </a>
+
+            </div>
+
+            <!-- TP 2 -->
+
+            <div class="tp-card">
+
+                <div class="tp-info">
+                    <h3>TP 2 - Les composants</h3>
+
+                    <p>
+                        Création et utilisation des composants
+                        dans une application React.
+                    </p>
+
+                    <span class="tag">Components</span>
+                </div>
+
+                <a href="../public/docs/React2.pdf"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir le TP
+                </a>
+
+            </div>
+
+            <!-- TP 3 -->
+
+            <div class="tp-card">
+
+                <div class="tp-info">
+                    <h3>TP 3 - Props et State</h3>
+
+                    <p>
+                        Manipulation des données et gestion
+                        de l'état des composants.
+                    </p>
+
+                    <span class="tag">Props & State</span>
+                </div>
+
+                <a href="../public/docs/React3.pdf"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir le TP
+                </a>
+
+            </div>
+
+            <!-- TP 4 -->
+
+            <div class="tp-card">
+
+                <div class="tp-info">
+                    <h3>TP 4 - Hooks React</h3>
+
+                    <p>
+                        Utilisation des Hooks comme useState
+                        et useEffect.
+                    </p>
+
+                    <span class="tag">React Hooks</span>
+                </div>
+
+                <a href="../public/docs/React4.pdf"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir le TP
+                </a>
+
+            </div>
+
+            <!-- PROJECT -->
+
+            <div class="tp-card">
+
+                <div class="tp-info">
+                    <h3>Projet React</h3>
+
+                    <p>
+                        Réalisation d'un projet pratique
+                        avec React.
+                    </p>
+
+                    <span class="tag">Project</span>
+                </div>
+
+                <a href="../public/docs/ProjetReact.pdf"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir le projet
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+        © 2026 Imane Mkadem — Portfolio
+    </footer>
+
+</body>
+</html>
