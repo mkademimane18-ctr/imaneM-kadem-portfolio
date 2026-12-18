@@ -281,23 +281,33 @@
             <div class="tp-card">
 
                 <div class="tp-info">
-                    <h3>TP 2 - Les composants</h3>
+                    <h3>atelier 2 </h3>
 
                     <p>
-                        Création et utilisation des composants
-                        dans une application React.
+                        
                     </p>
 
                     <span class="tag">Components</span>
                 </div>
 
-                <a href="../public/docs/React2.pdf"
+                <a href="../public/docs/Game.zip"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer" download>
+                    Voir l'atelier dossier
+                </a>
+                <a href="../public/images/atelier2.png"
                    class="tp-link"
                    target="_blank"
                    rel="noopener noreferrer">
-                    Voir le TP
+                    Voir screenshot
                 </a>
-
+<a href="../public/images/atelier22.png"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir screenshot 2
+                </a>
             </div>
 
             <!-- TP 3 -->
