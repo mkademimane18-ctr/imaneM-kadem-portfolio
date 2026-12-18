@@ -302,11 +302,11 @@
                    rel="noopener noreferrer">
                     Voir screenshot
                 </a>
-<a href="../public/images/atelier22.png"
+<a href="https://game-kappa-plum.vercel.app/"
                    class="tp-link"
                    target="_blank"
                    rel="noopener noreferrer">
-                    Voir screenshot 2
+                   visiter le lien
                 </a>
             </div>
 
@@ -315,14 +315,13 @@
             <div class="tp-card">
 
                 <div class="tp-info">
-                    <h3>TP 3 - Props et State</h3>
+                    <h3></h3>
 
                     <p>
-                        Manipulation des données et gestion
-                        de l'état des composants.
+                        
                     </p>
 
-                    <span class="tag">Props & State</span>
+                    <span class="tag"></span>
                 </div>
 
                 <a href="../public/docs/React3.pdf"
@@ -339,14 +338,13 @@
             <div class="tp-card">
 
                 <div class="tp-info">
-                    <h3>TP 4 - Hooks React</h3>
+                    <h3></h3>
 
                     <p>
-                        Utilisation des Hooks comme useState
-                        et useEffect.
+                        .
                     </p>
 
-                    <span class="tag">React Hooks</span>
+                    <span class="tag"></span>
                 </div>
 
                 <a href="../public/docs/React4.pdf"
@@ -363,14 +361,13 @@
             <div class="tp-card">
 
                 <div class="tp-info">
-                    <h3>Projet React</h3>
+                    <h3></h3>
 
                     <p>
-                        Réalisation d'un projet pratique
-                        avec React.
+                        
                     </p>
 
-                    <span class="tag">Project</span>
+                    <span class="tag"></span>
                 </div>
 
                 <a href="../public/docs/ProjetReact.pdf"
