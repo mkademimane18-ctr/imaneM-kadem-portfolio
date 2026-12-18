@@ -306,7 +306,7 @@
                    class="tp-link"
                    target="_blank"
                    rel="noopener noreferrer">
-                   visiter le lien
+                   visiter le lien en ligne
                 </a>
             </div>
 
@@ -315,22 +315,27 @@
             <div class="tp-card">
 
                 <div class="tp-info">
-                    <h3></h3>
+                    <h3>atelier 3</h3>
 
                     <p>
-                        
+                        quranKarim
                     </p>
 
                     <span class="tag"></span>
                 </div>
 
-                <a href="../public/docs/React3.pdf"
+                <a href="../public/docs/quran-app.zip"
                    class="tp-link"
                    target="_blank"
-                   rel="noopener noreferrer">
-                    Voir le TP
+                   rel="noopener noreferrer" download>
+                    Voir le dossier
                 </a>
-
+ <a href="https://qurankarim-coral.vercel.app/"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer" download>
+                    Voir le lien en ligne
+                </a>
             </div>
 
             <!-- TP 4 -->
