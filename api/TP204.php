@@ -343,7 +343,7 @@
             <div class="tp-card">
 
                 <div class="tp-info">
-                    <h3></h3>
+                    <h3>EFM </h3>
 
                     <p>
                         .
@@ -352,11 +352,11 @@
                     <span class="tag"></span>
                 </div>
 
-                <a href="../public/docs/React4.pdf"
+                <a href="../public/docs/EFF.pdf"
                    class="tp-link"
                    target="_blank"
                    rel="noopener noreferrer">
-                    Voir le TP
+                    Voir l'EFF
                 </a>
 
             </div>
