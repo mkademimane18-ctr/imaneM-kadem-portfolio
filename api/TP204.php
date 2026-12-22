@@ -366,7 +366,7 @@
             <div class="tp-card">
 
                 <div class="tp-info">
-                    <h3></h3>
+                    <h3>Atelier 4 </h3>
 
                     <p>
                         
@@ -375,13 +375,18 @@
                     <span class="tag"></span>
                 </div>
 
-                <a href="../public/docs/ProjetReact.pdf"
+                <a href="https://reactapp-26c6ed.gitlab.io"
                    class="tp-link"
                    target="_blank"
                    rel="noopener noreferrer">
-                    Voir le projet
+                    Voir l'atelier
                 </a>
-
+               <a href="../public/docs/Atelier4REACT.pdf"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir les captures d'écran
+                </a>
             </div>
 
         </div>
