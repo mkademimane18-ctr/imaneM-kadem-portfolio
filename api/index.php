@@ -814,7 +814,12 @@ footer {
                 <h3>Jira</h3>
                 <p>Organisation et suivi des projets.</p>
             </div>
-
+            <div class="skill reveal">
+    <div class="skill-icon">⚛️</div>
+    <h3>React.js</h3>
+    <p>Création d'interfaces web dynamiques et interactives.</p>
+</div>
+ 
         </div>
     </div>
 

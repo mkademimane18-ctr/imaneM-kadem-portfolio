@@ -366,7 +366,7 @@
             <div class="tp-card">
 
                 <div class="tp-info">
-                    <h3>Atelier 4 </h3>
+                    <h3>Atelier 1 REACT </h3>
 
                     <p>
                         
@@ -388,6 +388,39 @@
                     Voir les captures d'écran
                 </a>
             </div>
+
+
+            <div class="tp-card">
+
+                <div class="tp-info">
+                    <h3>Atelier 2 REACT </h3>
+
+                    <p>
+                        
+                    </p>
+
+                    <span class="tag"></span>
+                </div>
+
+                <a href="https://appcartes-ebdfe4.gitlab.io/"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir l'atelier
+                </a>
+               <a href="../public/docs/atelier5REACT.pdf"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir les captures d'écran
+                </a>
+            </div>
+
+
+
+
+
+
 
         </div>
 
