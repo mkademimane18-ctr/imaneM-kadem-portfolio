@@ -417,7 +417,49 @@
             </div>
 
 
+<div class="tp-card">
 
+                <div class="tp-info">
+                    <h3>Atelier 3 REACT </h3>
+
+                    <p>
+                        
+                    </p>
+
+                    <span class="tag"></span>
+                </div>
+
+                <a href="https://atelier3-c1c4c2.gitlab.io/"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir l'atelier
+                </a>
+               
+            </div>
+
+
+            
+<div class="tp-card">
+
+                <div class="tp-info">
+                    <h3>Atelier 4 REACT </h3>
+
+                    <p>
+                        
+                    </p>
+
+                    <span class="tag"></span>
+                </div>
+
+                <a href="https://atelier4-34c313.gitlab.io/"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir l'atelier
+                </a>
+               
+            </div>
 
 
 

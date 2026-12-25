@@ -942,7 +942,7 @@ footer {
                      class="project-image">
 
                 <div class="project-content">
-                    <h3>Projet à venir</h3>
+                    <h3></h3>
 
                     <p>
                         De nouvelles idées et réalisations seront
@@ -953,8 +953,8 @@ footer {
                         Web Development
                     </div>
 
-                    <a href="#contact" class="btn btn-outline">
-                        En savoir plus →
+                    <a href="https://qurankarim-coral.vercel.app/" class="btn btn-outline">
+                        Voir le projet ↗
                     </a>
                 </div>
             </div>
