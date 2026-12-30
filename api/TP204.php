@@ -484,7 +484,28 @@ https://atelier5-ce8774.gitlab.io"
                 </a>
                
             </div>
+           
+<div class="tp-card">
 
+                <div class="tp-info">
+                    <h3>Atelier 6 REACT </h3>
+
+                    <p>
+                        
+                    </p>
+
+                    <span class="tag"></span>
+                </div>
+
+                <a href="
+https://atelier6-5b96fa.gitlab.io/"
+                   class="tp-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Voir l'atelier
+                </a>
+               
+            </div>
 
 
 
